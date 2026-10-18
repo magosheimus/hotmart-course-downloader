@@ -89,7 +89,3 @@ Informe seu email e senha da Hotmart quando o script pedir.
 - ⚠️ Use **apenas** para cursos que você comprou.
 - Projeto educacional. Use com responsabilidade.
 
-
----
-
-Projeto educacional. Use com responsabilidade.
